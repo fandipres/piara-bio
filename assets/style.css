@@ -3,7 +3,7 @@
    Palet disamakan dengan aplikasi (piara_mobile). */
 @font-face {
   font-family: Nunito;
-  src: url("fonts/Nunito.ttf") format("truetype");
+  src: url("fonts/Nunito.woff2") format("woff2");
   font-weight: 200 1000;
   font-display: swap;
 }

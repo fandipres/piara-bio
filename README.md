@@ -10,6 +10,7 @@ The public site for **Piara**, served through GitHub Pages at `https://piara.fan
 | `privacy-policy/`, `terms-conditions/`, `disclaimer/` | Legal pages |
 | `assets/` | Styles, script, the local font, logo and icons, app screenshots, and the social preview image |
 | `404.html` | Not found page |
+| `tailwind.config.js`, `tailwind.src.css` | Source for `assets/tailwind.css` |
 | `sitemap.xml`, `robots.txt`, `CNAME` | SEO and custom domain |
 
-A plain static site (HTML, Tailwind CSS from its CDN, and a little JavaScript, with no build step). The Nunito font is served locally, under the SIL Open Font License (`assets/fonts/OFL.txt`).
+A plain static site (HTML, compiled Tailwind CSS, and a little JavaScript). After changing Tailwind classes, rebuild the stylesheet with `npx tailwindcss@3.4.17 -i tailwind.src.css -o assets/tailwind.css --minify`. The Nunito font is served locally, under the SIL Open Font License (`assets/fonts/OFL.txt`).
