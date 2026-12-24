@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,33 +7,87 @@
 <meta name="description" content="Ketentuan memakai aplikasi Piara.">
 <link rel="canonical" href="https://piara.fandipres.my.id/terms-conditions/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Piara">
 <meta property="og:title" content="Syarat dan ketentuan · Piara">
 <meta property="og:description" content="Ketentuan memakai aplikasi Piara.">
 <meta property="og:url" content="https://piara.fandipres.my.id/terms-conditions/">
+<meta property="og:image" content="https://piara.fandipres.my.id/assets/og-image-1200x630.png">
 <meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://piara.fandipres.my.id/assets/og-image-1200x630.png">
 <meta name="theme-color" content="#c2410c">
-<link rel="icon" type="image/svg+xml" href="../assets/ikon.svg">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon-180x180.png">
+<script>try{var t=localStorage.getItem("tema");if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: { extend: {
+    colors: {
+      merek: { 50: '#FFF1E9', 100: '#FFE0D1', 200: '#FFC4AC', 300: '#FFAF93', 400: '#FF9B7A', 500: '#E4572B', 600: '#C2410C', 700: '#A33509', 800: '#7F2A0A', 900: '#5C200A' },
+      gold: { 400: '#FFD23F', 600: '#8A5A00' },
+      api: '#E4572B',
+      kertas: '#FFF6F0',
+      tinta: '#2A1A4A',
+      malam: '#1C1626',
+      'kartu-malam': '#2D2540',
+    },
+    fontFamily: { sans: ['Nunito', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'] },
+  } },
+}
+</script>
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/script.js" defer></script>
+<noscript><style>.fade-in, .fade-in-up { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
-<body>
-<main>
-  <p><a href="../">Piara</a></p>
-  <h1>Syarat dan ketentuan</h1>
-  <p class="redup">Berlaku sejak 24 Desember 2026.</p>
-  <p>Dengan memakai Piara, kamu menyetujui ketentuan ini.</p>
+<body class="bg-kertas text-stone-800 dark:bg-malam dark:text-stone-200 antialiased font-sans transition-colors duration-300">
+<nav class="sticky top-0 z-50 bg-kertas/80 dark:bg-malam/80 backdrop-blur-md border-b border-stone-200/60 dark:border-stone-700/50">
+  <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+    <a href="../" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-tinta dark:text-white" aria-label="Piara, beranda"><img src="../assets/logo.svg" width="94" height="40" alt="" class="dark:hidden"><img src="../assets/logo-terbalik.svg" width="94" height="40" alt="" class="hidden dark:block"></a>
+    <div class="flex items-center space-x-2">
+      <button id="tombol-bagikan" type="button" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-stone-200/60 dark:hover:bg-stone-700/50 text-stone-600 dark:text-stone-300 transition" aria-label="Bagikan halaman ini"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg></button>
+      <button id="tombol-tema" type="button" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-stone-200/60 dark:hover:bg-stone-700/50 text-stone-600 dark:text-stone-300 transition" aria-label="Ganti tema terang atau gelap">
+        <span class="dark:hidden"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg></span>
+        <span class="hidden dark:block"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<main class="prose">
+<p class="nav-kecil"><a href="../">Piara</a> › Syarat dan ketentuan</p>
+<h1>Syarat dan ketentuan</h1>
+<p class="redup">Berlaku sejak 24 Desember 2026.</p>
+<p>Dengan memakai Piara, kamu menyetujui ketentuan ini.</p>
 
-  <h2>Pemakaian</h2>
-  <p>Piara boleh dipakai gratis untuk mencatat perawatan hewan peliharaanmu. Jangan memakainya untuk hal yang melanggar hukum.</p>
+<h2>Pemakaian</h2>
+<p>Piara boleh dipakai gratis untuk mencatat perawatan hewan peliharaanmu. Jangan memakainya untuk hal yang melanggar hukum.</p>
 
-  <h2>Data kamu</h2>
-  <p>Catatan yang kamu buat adalah milikmu. Piara belum punya fitur cadangan sendiri, jadi catatan bisa hilang bila aplikasi dicopot atau HP rusak.</p>
+<h2>Data kamu</h2>
+<p>Catatan yang kamu buat adalah milikmu. Piara belum punya fitur cadangan sendiri, jadi catatan bisa hilang bila aplikasi dicopot atau HP rusak.</p>
 
-  <h2>Hak atas aplikasi</h2>
-  <p>Nama, kode, gambar hewan, dan tampilan Piara adalah milik Presly Studio.</p>
+<h2>Hak atas aplikasi</h2>
+<p>Nama, kode, gambar hewan, dan tampilan Piara adalah milik Presly Studio.</p>
 
-  <h2>Perubahan</h2>
-  <p>Fitur dan ketentuan bisa berubah. Tanggal di atas menunjukkan versi yang berlaku. Pertanyaan bisa dikirim ke <a href="mailto:preslystudio@gmail.com">preslystudio@gmail.com</a>.</p>
+<h2>Perubahan</h2>
+<p>Fitur dan ketentuan bisa berubah. Tanggal di atas menunjukkan versi yang berlaku. Pertanyaan bisa dikirim ke <a href="mailto:preslystudio@gmail.com">preslystudio@gmail.com</a>.</p>
 </main>
-<footer><a href="../privacy-policy/">Kebijakan privasi</a> · <a href="../terms-conditions/">Syarat dan ketentuan</a> · <a href="../disclaimer/">Disclaimer</a><br>© 2026 <a href="https://www.fandipres.my.id">Presly Studio</a></footer>
+<footer class="bg-white dark:bg-black/20 text-stone-600 dark:text-stone-400 py-8 border-t border-stone-200 dark:border-stone-800">
+  <div class="container mx-auto px-6">
+    <div class="flex flex-col-reverse md:flex-row justify-between items-center gap-5">
+      <div class="flex flex-col sm:flex-row items-center gap-3 text-center">
+        <span class="inline-flex items-center gap-2 font-extrabold text-tinta dark:text-white"><img src="../assets/logo.svg" width="70" height="30" alt="" class="dark:hidden"><img src="../assets/logo-terbalik.svg" width="70" height="30" alt="" class="hidden dark:block"><span class="sr-only">Piara</span></span>
+        <span class="text-sm">© <span id="tahun">2026</span> <a href="https://www.fandipres.my.id" target="_blank" rel="noopener" class="hover:text-merek-600 dark:hover:text-merek-400 transition">Presly Studio</a> · <a href="mailto:preslystudio@gmail.com" class="hover:text-merek-600 dark:hover:text-merek-400 transition">preslystudio@gmail.com</a></span>
+      </div>
+      <nav aria-label="Halaman lain" class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium">
+        <a href="../privacy-policy/" class="hover:text-merek-600 dark:hover:text-merek-400 transition">Kebijakan privasi</a>
+        <a href="../terms-conditions/" class="hover:text-merek-600 dark:hover:text-merek-400 transition">Syarat dan ketentuan</a>
+        <a href="../disclaimer/" class="hover:text-merek-600 dark:hover:text-merek-400 transition">Disclaimer</a>
+      </nav>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
