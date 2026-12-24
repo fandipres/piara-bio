@@ -7,7 +7,7 @@ The public site for **Piara**, served through GitHub Pages at `https://piara.fan
 | Part | Contents |
 |---|---|
 | `index.html` | Home page |
-| `privacy-policy/` | Privacy policy |
+| `privacy-policy/`, `terms-conditions/`, `disclaimer/` | Legal pages |
 | `assets/` | Styles, the local font and icon, and app screenshots |
 | `sitemap.xml`, `robots.txt`, `CNAME` | SEO and custom domain |
 
