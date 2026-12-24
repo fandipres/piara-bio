@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://piara.fandipres.my.id/sitemap.xml
